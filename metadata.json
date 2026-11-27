@@ -1,0 +1,8 @@
+{
+  "name": "Executive Brief",
+  "description": "Private pre-meeting briefs, commitment tracking, and post-meeting capture for senior media executives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
